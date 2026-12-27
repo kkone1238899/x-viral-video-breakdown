@@ -1185,9 +1185,54 @@
 
 **怎么用它搞钱**：宠物同款复刻可做成给养宠用户和宠物商家的代做服务，一张照片换进爆款卡点片；提示词模板加定妆照流程打包成付费资料或小程序入口。
 
+### 案例 80：先找 outlier 再拆——TikTok 增长 Agent 的五段逆向与钩子库
+
+拆解对象：[@Spencer_Tribe 的 TikTok Growth Agent 全课程 Article](https://x.com/Spencer_Tribe/status/2135822655576269264)（2026-12-24 03:39 北京；作者是文中数据工具 InsightTok AI 创始人，含自有产品推广，拆解框架本身可脱离工具使用）
+
+适用场景：做 TikTok/短视频账号、想用竞品数据决定下一条拍什么，而不是让 AI 凭空想选题的人。
+
+- **别搜"爆款"，搜 outlier**：判断一条视频值不值得拆，看它相对作者自身基线的倍数，不看绝对播放量——常态 2,000 播放的账号一条冲到 50 万，比常态 200 万的账号冲到 300 万更值得研究，前者一定有某个变量（开头、选题、格式、时机）起了作用
+- **先给 AI 定义"成功"**：拆之前先告诉 Agent 你要的是播放、收藏、转化还是涨粉，同样的两条视频在不同目标下结论相反；不定义成功，拆解只会给出泛泛的"钩子好"
+- **钩子库五字段**：每条拆出的开头按五格入库——原开头、来源视频、实测数据、背后的心理机制、改编到自己受众的版本；五种可复用结构先测：意外发现、个人实验、对比、犯错复盘、预算/条件约束，共同点是抛出一个问题、其余内容负责回答
+- **整片五段逆向**：钩子（为什么停下）→ 铺垫（观众需要先知道什么）→ 推进（什么在推着往下看）→ 兑现（承诺给了没有）→ 下一步动作（评论/关注/收藏/进店有没有自然理由）；拆完用一句话验收：看完的人会不会觉得时间花得值
+- **借结构不借词**：把爆款抽象成格式再跨赛道迁移（如"同输入、多选项、可测结果"的对比格式可套健身、美妆、工具、采购）；没真做过的实验不要声称做过，借的是结构、结果要自己挣
+- **选题矩阵**：5 个受众痛点 × 6 种格式（对比/个人实验/新手误区/教程/预算挑战/测评）= 30 个选题，不用全拍，价值在于有得选而不是临时硬想
+
+**怎么用它搞钱**：把 outlier 筛选+五段逆向做成给商家/达人的"竞品拆解周报"服务；或用钩子库批量给带货素材换开头，用数据决定哪条加投。
+
+### 案例 81：拆账号先拆评论区——近 10 条爆款评论分 5 类人
+
+拆解对象：[@zmtlpg 的拆账号用户画像帖](https://x.com/zmtlpg/status/2136731550175973389)（2026-12-26 15:51 北京；帖内技能为 skillmd.com 上的 user-persona-analysis，未独立核验技能本体）
+
+适用场景：发了几十条有播放却没人买、不知道到底是谁在看的带货/知识付费账号。
+
+- **证据只用评论原话**：把近 10 条爆款的评论导出喂给模型，只留原话、不让它编人设——画像的证据是观众自己说的话，不是模型想象的目标用户
+- **四维分 5 类人**：按年龄、身份、痛点、付费意愿把评论者分成 5 类，每类只写一句：他为什么停下、又为什么愿意掏钱
+- **一条只服务一类人**：下一条选题只对准其中一类，不再一条讨好所有人；讨好所有人的内容谁都不会买单
+- **技能里的涨粉倍数别当承诺**：作者明确提醒，画像技能自带的增长数字不可信，自己账号的评论才是证据
+- **验收问题**：你说得出真正会买单的那类人最怕什么吗——说不出，先拆评论区再谈内容
+
+**怎么用它搞钱**：给商家客户做账号诊断时先跑评论画像，用"5 类人+每类一句停下/掏钱理由"做交付物，再按类人定选题和带货话术，比先谈播放量更接近成交。
+
+### 案例 82：宋式美学系列全拆——先定审美标准，再让 AI 动起来
+
+拆解对象：[@EricBlock2100 拆 @PixelAigc 宋式美学系列的 Article](https://x.com/EricBlock2100/status/2136987710384484772)（2026-12-27 08:49 北京；原帖 @PixelAigc 2026-12-24 发布，数据与耗时为原作者自述、拆解者转述，未独立实测；配套开源工作流 pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow 275★ 暂无 LICENSE、skill pixelaigc/ai-short-drama-pipeline 40★ MIT，2026-12-27 经 API 核验）
+
+适用场景：做风格化系列短片（国风/治愈/审美向）、想靠系列感和收藏立账号的人。
+
+- **三步顺序写死**：生图出首帧定审美 → 本地图生视频让图动 → 手工剪辑定节奏；顺序反过来（先抽卡再挑）挑出的画面没有统一风格，账号立不住
+- **审美四标准先定死**：留白（三分之一画面是空的）、颜色（天青/月白/浅赭、饱和度压低）、标志物（器物比人物更能代表风格）、动作幅度小（落雪/翻书/烟气）；每集是同一套标准的换场景，这才是系列感和收藏的来源
+- **图生视频只给一个动作**：镜头指令只写一个动作（缓慢推近/雪落下/茶烟升起），动作给多了画面容易崩；出图提示词换场景只换中间的画面描述，风格段不动
+- **收藏≈点赞是信号**：原系列 8 集数据里收藏数接近点赞数的帖子，说明观众想留着当审美参考——卖的是"存下来以后看"的感觉，这类信号比单纯点赞更值得追
+- **剪辑五纪律**：4 秒片段取中间 2–3 秒最流畅段、开头 2 秒放最好看的一帧、原声静音统一配乐、片段动静明暗相间、封面格式字体固定
+- **翻车清单先行**：手指变形、中文乱码、人物穿帮（服装穿越）、留白不够、太暗、动作太快、过于写实——7 种画面直接删，不进成片
+- **"零成本"要听全**：本地生成边际成本近零，前提是已有 12G 以上显存显卡（3060 12G 跑 4 秒 1080P 超分 2K 约 10 分钟、4070 16G 约 3 分钟，作者自述）；没卡先用云端验证审美和选题，别为省生成费先买卡
+
+**怎么用它搞钱**：把"审美四标准+三步流程"平移到唐风/敦煌/自有赛道做系列号接广告；或给文旅/茶器/家居商家做同风格系列短片代做，系列感本身就是交付物。
+
 ## 拉片工具
 
-### [Lapian Notes（拉片笔记）](https://github.com/bkingfilm/lapian-notes) ⭐837（2026-12-14 经 API 核验，MIT）
+### [Lapian Notes（拉片笔记）](https://github.com/bkingfilm/lapian-notes) ⭐850（2026-12-27 经 API 核验，MIT）
 
 一句话：AI 辅助的电影拉片工具——本地抽帧+字幕打包发任意 AI，导回结果自动生成剧情泳道时间轴、结构树与观众情绪曲线，全本地运行不上传数据；适合想系统学电影叙事/批量拆爆款结构的创作者。
 
@@ -1197,7 +1242,7 @@
   3. 浏览器直接打开在线试用版（l.bking.film），下载完整版才有本地转码与自动搜字幕
 - **怎么用它搞钱**：用它批量拉片同赛道爆款，输出"泳道时间轴+情绪曲线"拆解帖/视频做内容引流；或接"竞品视频深度拆解"咨询单。
 
-### [Miko Video Ad Stack](https://github.com/mikoxai/miko-video-ad-stack) ⭐24（2026-12-14 经 API 核验，暂无 LICENSE，预览版）
+### [Miko Video Ad Stack](https://github.com/mikoxai/miko-video-ad-stack) ⭐25（2026-12-27 经 API 核验，暂无 LICENSE，预览版）
 
 一句话：一个走完"品牌调研 → 参考片拆解 → 广告策划 → Higgsfield 生成"全程的 guided skill，核心就是把参考片拆解变成可执行的广告生产计划；适合接品牌广告单 / 带货短视频的创作者。
 
@@ -1208,7 +1253,7 @@
 - **怎么用它搞钱**：把"参考片拆解 + 策划 + 生成计划"做成标准化交付，接品牌广告代做单；或用它批量拆同赛道广告出拆解内容引流。
 - **注意**：仓库自述为预览版，端到端真实品牌实测 pilot 仍待验证，收录时按"拆解方法可用、整链待实测"理解；2026-11-12 仍有更新，star 23 刚过收录线。
 
-### [reanimate](https://github.com/NiazMorshed2007/reanimate) ⭐3846（2026-12-14 经 API 核验，MIT）
+### [reanimate](https://github.com/NiazMorshed2007/reanimate) ⭐4378（2026-12-27 经 API 核验，MIT）
 
 一句话：Claude Code 技能，逐帧逆向任何动画（网站、录屏、mp4、gif、Lottie），拆出动作规格并给出复刻方案，再用"同法复拍比对"验证复刻像不像；适合想把看过的动效变成可复刻资产的人。
 
@@ -1219,7 +1264,7 @@
 - **怎么用它搞钱**：用它把爆款动效 / 转场拆成可交付的规格表，接"动效复刻"单；或把"录制 → 规格 → 复刻 → 比对"做成教程引流。
 - **注意**：主战场是网页动效逆向（CSS / GSAP / three.js），视频拉片是其输入形态之一（录屏 / mp4），按"逐帧逆向方法论可迁移"收录，非纯视频拉片工具。
 
-### [rea-video](https://github.com/JuneYaooo/rea-video) ⭐18832（2026-12-14 经 API 核验，Apache-2.0）
+### [rea-video](https://github.com/JuneYaooo/rea-video) ⭐22074（2026-12-27 经 API 核验，Apache-2.0）
 
 一句话：丢进去一段视频，AI 逐镜拆出每个镜头是实拍、AI 生成还是代码渲染，分析运镜、灯光、转场、字幕和背景音乐，反推每个镜头可能用的 AI 提示词，最后输出一份"复刻施工图"；适合想把爆款视频变成可执行复刻方案的创作者。
 
@@ -1232,7 +1277,7 @@
 - **2026-12-01 X 侧新动态**：四条不同作者的帖子同日介绍 rea-video（@the15frame 11-30 00:10、@MirrortekUK 11-30 08:21 13 项目工具链第 01 项、@osirtt 11-30 15:27 实测、@Resource9999 12-01 09:01）；@osirtt 实测：19 秒切 10 镜，第 5 镜与第 7 镜实为同一女生坐沙发接着说话、中间插录屏，两句台词可一次生成再剪开；@the15frame 另提第二条路：开源剪辑应用 openfilm 接 Gemini Neon，只给 YouTube 链接就能学别人怎么剪。
 - **2026-12-01 午档 X 侧新动态**：@yiyirats 13:19 再推（15K Star，Claude Code/Codex 可接；四步：画面定性→运镜/灯光/转场/字幕/BGM→倒推提示词→完整复刻方案，标明实拍/AI/代码分工；镜头节奏、字幕出现时间、音效位置都拆得出来）；评论区 @vic_ai_ade 问倒推后再生成人物和运镜能否对上原拆解，@fffo78341202 指局限是只拆镜头画面、钩子文案未拆。
 
-### [OpenMotion](https://github.com/nexu-io/openmotion) ⭐19830（2026-12-14 经 API 核验，Apache-2.0）
+### [OpenMotion](https://github.com/nexu-io/openmotion) ⭐21054（2026-12-27 经 API 核验，Apache-2.0）
 
 一句话：给本地 AI Agent 用的开源版 CapCut + 视频复刻工作台——把参考视频拆成 Motion.md（Markdown 记录"片子怎么剪"），Agent 照着重搭镜头、换品牌与文案，导出可继续改的 MP4 工程；适合想复刻爆款 launch 视频/产品宣传片的人。
 
@@ -1243,7 +1288,7 @@
 - **怎么用它搞钱**：接"launch 视频复刻"单：客户给参考片 + 品牌素材，交付可编辑工程（客户以后能自己改），比一段成片值钱；或把 Motion.md 写法做成教程引流。
 - **注意**：软件本身免费、不收订阅与渲染费，但 Agent 订阅与外部模型 API 按各自账号计费；同名假仓库 swordagentstar5/Openmotion（0 星，只有一个 README，下载按钮链外部网站）别点；"还原度超 95%"未经证实，评论区实测体感约 85%–90%。
 
-### [vibe-knowledge-video](https://github.com/xiazhuo123456789/vibe-knowledge-video) ⭐264（2026-12-14 经 API 核验，许可未识别）
+### [vibe-knowledge-video](https://github.com/xiazhuo123456789/vibe-knowledge-video) ⭐294（2026-12-27 经 API 核验，许可未识别）
 
 一句话：Vibe 知识大赏风格的 AI 知识视频 Skill——纯代码生成电影感知识短视频（无配音、双语字幕、合成 BGM、历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）；适合想做知识类短视频、想先学风格再动手的人。
 
@@ -1254,7 +1299,7 @@
 - **怎么用它搞钱**：按这套"1091 帧逐秒分析"的方法拆你所在赛道的知识爆款，输出风格模板接"知识短视频代做"单；或把分析记录做成拆解内容引流。
 - **注意**：GitHub API 未识别其 LICENSE，商用前请先确认授权。
 
-### [hook-lab](https://github.com/hongfamonvAI/hook-lab) ⭐121（2026-12-14 经 API 核验，MIT）
+### [hook-lab](https://github.com/hongfamonvAI/hook-lab) ⭐122（2026-12-27 经 API 核验，MIT）
 
 一句话：Claude Code skill，拆解短视频的 hook、脚本结构和爆款逻辑，输出适配小红书/视频号的改写方向；适合想把一条爆款的开头拆成可验证改法的人。
 
@@ -1264,7 +1309,7 @@
   3. 保留分析记录，适合把几条同类视频放在一起比；经 @Haosen9527 11-12 对标拆解长文引入
 - **怎么用它搞钱**：用它批量拆同赛道爆款的开头，出"开头改写方向"报告接咨询单；或把几条同类视频的开头对比做成内容引流。
 
-### [zk-creative-process-skill](https://github.com/ZK-JackUltra/zk-creative-process-skill) ⭐40（2026-12-14 经 API 核验，MIT）
+### [zk-creative-process-skill](https://github.com/ZK-JackUltra/zk-creative-process-skill) ⭐40（2026-12-27 经 API 核验，MIT）
 
 一句话：买量素材处理流程 skill——用 PowerShell、FFmpeg 和 FFprobe 处理本地视频，抽关键帧、整理参考分镜，多条同方向素材放在一起找创意；适合做游戏买量/产品短视频、想从参考片里找创意方向的人。
 
@@ -1275,7 +1320,7 @@
 - **怎么用它搞钱**：用它给游戏/产品客户出"参考分镜 + 创意方向"方案，接买量素材策划单；或把"多条同方向素材找创意"的方法做成教程引流。
 - **注意**：偏游戏买量素材，拉片环节为抽关键帧 + 整理参考分镜，按"方法可迁移"收录。
 
-### [ComfyUI-ReaVideoBreakdown](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) ⭐204（2026-12-14 经 API 核验，MIT）
+### [ComfyUI-ReaVideoBreakdown](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) ⭐211（2026-12-27 经 API 核验，MIT）
 
 一句话：rea-video 思路的 ComfyUI 节点版——把参考视频逐镜拆成"怎么拍的 + 提示词怎么写"，直接在 ComfyUI 里跑；适合在 ComfyUI 工作流里做拉片、不想切出去用独立工具的人。
 
@@ -1285,7 +1330,7 @@
   3. 输出 VIDEO.md（rea-video 同款开放格式）+ 结构化 JSON + 纯提示词文本；用本地 VLM 文本编码器跑，不另接云端
 - **怎么用它搞钱**：用它在 ComfyUI 里批量拆同赛道爆款，输出"逐镜提示词 + H3 Ref2VA 改写"接复刻代做单；或把拆解报告做成内容引流。
 
-### [videomd](https://github.com/videomd/videomd) ⭐28（2026-12-14 经 API 核验，Apache-2.0）
+### [videomd](https://github.com/videomd/videomd) ⭐30（2026-12-27 经 API 核验，Apache-2.0）
 
 一句话：VIDEO.md 开放格式规范库——给每条视频配一份"模型能一层层读下去"的拆解包（卡片 → 总览 → 时间轴 → 单镜头 → 原始数据），rea-video 输出的就是这个格式；适合想把拉片结果存成 Agent 可读资产的人。
 
@@ -1295,7 +1340,7 @@
   3. 23★ 刚过收录线，2026-11-30 仍有更新，是 rea-video 生态的格式底座，按"格式标准"收录
 - **怎么用它搞钱**：按 VIDEO.md 格式给客户出"可复用的拆解资产包"（不只是一次性报告），接拆解咨询单时交付物更值钱；或用它统一团队拉片输出格式，做教程引流。
 
-### [posts.design MCP](https://github.com/posts-design/mcp) ⭐89（2026-12-14 经 API 核验，MIT）
+### [posts.design MCP](https://github.com/posts-design/mcp) ⭐89（2026-12-27 经 API 核验，MIT）
 
 一句话：连上 posts.design 的 MCP 服务，让 Agent 直接拆大牌 launch 视频的导演手法（hook、节拍、字体、色彩、结尾卡，每处配静帧），并能按那个风格给你重拍一条；适合做产品发布/品牌 launch 视频、想学大牌打法的人。
 
@@ -1307,7 +1352,7 @@
 - **注意**：拆解对象是 posts.design 图库里的真实品牌帖（launch、轮播、OG 图、X 头图），不是任意视频；按"大牌 launch 片导演拆解"收录。
 
 
-### [GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) ⭐445（2026-12-14 经 API 核验，MIT）
+### [GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) ⭐1609（2026-12-27 经 API 核验，MIT）
 
 一句话：融合 rea-video 源码的视频逆向拆解技能包——丢入参考视频自动切镜、抽关键帧、拆运镜节奏并反推提示词与复刻方案，还打包 662 个开源纯代码视频技能按 10 大类整理；适合想一键扒爆款复刻、又不想买视频生成额度的人。经 X @fzc8848848、@guochen622 介绍，@NkaNkOMG 实剪验证（见案例 62）。
 
@@ -1317,7 +1362,7 @@
   3. 精度边界先知道：探针默认检出镜数偏少、快切循环镜会被合并（案例 62 实测默认 6 镜、调敏感 15 镜），精细复刻需人工校切点
 - **怎么用它搞钱**：用它快速拆同赛道爆款拿复刻方案接二创单；或把 662 技能分类挑选用做教程引流。
 
-### [riffsheet](https://github.com/riffkit/riffsheet) ⭐31（2026-12-14 经 API 核验，MIT）
+### [riffsheet](https://github.com/riffkit/riffsheet) ⭐34（2026-12-27 经 API 核验，MIT）
 
 一句话：给编程 Agent 用的本地视频拆解 skill——切点、字幕上下屏、响度、词时全部实测，Agent 读排版好的画面图补其余判断，产出一份「发生了什么、为什么留人、你的版本必须保留什么」的 riffsheet；适合不想把素材传云端、想把拉片结果喂给 Agent 继续干活的人。
 
@@ -1327,7 +1372,7 @@
   3. 与 rea-video 的分工：rea-video 偏逐镜定性与复刻施工图，riffsheet 偏实测时间数据（切点/字幕/响度/词时）+ 留人原因判断，适合拆口播与卡点类视频
 - **怎么用它搞钱**：用它批量拆竞品口播/带货视频，出「留人结构 + 必须保留项」报告接拆解咨询；本地离线对客户素材也好交代。
 
-### [video-breakdown-machine](https://github.com/brodyautomates/video-breakdown-machine) ⭐24（2026-12-14 经 API 核验，MIT）
+### [video-breakdown-machine](https://github.com/brodyautomates/video-breakdown-machine) ⭐60（2026-12-27 经 API 核验，MIT）
 
 一句话：rea-video 引擎外加一层封装——一条命令从链接到拆解报告，再把拆解转成一份 AI 能照着剪的 editing skill，并能跨多条视频找共同数字 pattern；适合用 Claude Code、想把拆解直接变成剪辑规范的人。
 
@@ -1336,6 +1381,26 @@
   2. 复核步是关键：平台压缩会抹掉测量证据，第一遍常把实拍误判为 AI 生成（作者实测手机实拍 11 镜中 5 镜被误判，复核后修正为 100% 实拍），能看帧的 AI 复核不能省
   3. 拆多条可比对哪些数字恒定，找账号级 pattern；批量拆整账号耗时长，作者另推云端跑批（付费），本地单条足够
 - **怎么用它搞钱**：把同赛道账号 10 条爆款拆出共同 pattern 与 editing skill，卖「账号剪辑规范」或接矩阵号代运营，交付物是可执行规范不只是一次性报告。
+
+### [social-account-doctor](https://github.com/JuneYaooo/social-account-doctor) ⭐461（2026-12-27 经 API 核验，MIT）
+
+一句话：小红书/抖音/快手/视频号/B站的账号体检+爆款拆解工具（rea-video 作者 JuneYaooo 出品）——给账号链接告诉你同赛道位置、top 在做什么你没做、这条为什么不爆，另有带货模式：结合 3–5 条同类对标拆流量点/转化点/品类镜头/复刻难度；适合做账号诊断、带货素材审查的人。
+
+- **上手要点**：
+  1. 直接跟 AI 助手说人话派活：「扫一下我这个号的同赛道」+主页链接出 5–10 条真对标并说明为什么是对标；「拆这条爆款」+链接，四行内拆钩子/开头/结构/封面/话题
+  2. 带货侧给商品详情/SKU/资质材料，生成可溯源的商品事实卡+口播脚本+分镜，事实卡保证脚本不编卖点；评论区反复被问/被质疑的问题单独整理
+  3. 抖音自有号可用官方 CLI 扫码免费拉作品/互动/文稿；搜对标、看他人作品评论需 TikHub 或自备链接文件，成本边界 README 写明
+- **怎么用它搞钱**：把"账号体检+爆款拆解+带货事实卡"打包成给商家/达人的诊断服务，先诊断再卖素材代做；或批量扫同赛道对标给自己的号定选题。
+
+### [AdCraft](https://github.com/GML-MMGroup/AdCraft) ⭐1098（2026-12-27 经 API 核验，许可证未识别）
+
+一句话：面向营销广告的 Agentic 视频制作平台，本体是广告生产管线（创意→脚本→分镜→生成→剪辑的无限画布），2026-12-15 上线"爆款视频拉片复刻"（Viral Video Remake）模块——按这个模块收录；适合想把竞品爆款广告拆完直接在同一画布里换品复刻的投放素材团队。
+
+- **上手要点**：
+  1. 两种部署：Docker 或原生部署（README 有两条路线文档），另有在线演示站可先看广告案例库再决定装不装
+  2. 工作方式是可编辑工作流而非一键出片：每步可增删、重排、单步重跑，满意的资产保留不重做；也能对话改片（"改第三个镜头""换这个角色"）
+  3. 角色/场景资产库+品牌专业模式，适合同一品牌批量出素材时保持一致性；商用前先确认许可证（API 未识别到明确 LICENSE）
+- **怎么用它搞钱**：千川/信息流素材代做时用拉片复刻模块拆竞品跑量素材，在同一画布换自家产品出新版，拆解到成片一条链交付；或给品牌客户做"竞品爆款复刻包"。
 
 ## 收录标准
 
@@ -1366,6 +1431,7 @@
 
 ## 更新日志
 
+- 2026-12-27 早档：新增 X 拉片干货 3 条（案例 80–82：@Spencer_Tribe outlier 倍数法+钩子库五字段+整片五段逆向 Article，作者为文中工具创始人含推广已注明、@zmtlpg 近 10 条爆款评论分 5 类人拆账号、@EricBlock2100 宋式美学系列全拆：审美四标准+三步顺序+7 翻车清单 Article，数据耗时原作者自述转述）+ GitHub 拉片工具 2 个（JuneYaooo/social-account-doctor 461★ MIT 账号体检+爆款拆解+带货事实卡、GML-MMGroup/AdCraft 1098★ 许可证未识别，广告平台按爆款拉片复刻模块收录）；另刷新 14 个老条目 star（rea-video 18832→22074、OpenMotion 19830→21054、GPT-code-video-skills 445→1609、reanimate 3846→4378、lapian-notes 837→850、vibe-knowledge-video 264→294、ComfyUI-ReaVideoBreakdown 204→211、video-breakdown-machine 24→60、riffsheet 31→34、videomd 28→30、hook-lab 121→122、miko-video-ad-stack 24→25、zk-creative-process-skill 40 与 posts-design/mcp 89 不变）；未收录 @AYi_AInotes 爆款逆向导演 Skill Article（已在流水线库 12-25 晚档收录，跨库去重）、@YanzhuT95936 Popost 转述帖（PopostAI/popost 11752★ 已在剪辑库与 curated 合集）；GitHub 文档关键词 video breakdown 前排均为库内老条目、shot analysis ai 全为体育类目，补充 video to prompt/lapian/爆款视频拆解命中候选，CattleZ/dance-video-to-prompt 与 imooooc/video-to-prompt 已在复制爆款库跨库去重，HeyChengC/vibe-knowledge-film 与库内 vibe-knowledge-video 主题重合未收，gracech0322-cmd/promptlab 仅本地视频不支持平台在线分析继续暂缓
 - 2026-12-14 早档：新增 X 拉片干货 14 条（案例 56–69：@AI_DVD6 先拆风格说明书再做片 6 步 Article、@TraceJie 631 原则+0.8 秒空窗逐镜排查 Article、@laurgrowth 长寿广告逆向 6 件套 Article、@LiEvancool Muse 复刻四步法+5 硬坑 Article 附 Jasper skill、@majiabin rea-video 96 秒成本账 Article、@leaf_sanren 喂原片单变量复刻、@NkaNkOMG 探针切镜精度实测、@cbcbwacb Antigravity+Muse 只改一次词、@Adam38363368936 广告拉片四要素、@cuixizaiye 家装 3D 锁几何、@xingxing6626 拆账号系统七步、@shreysampat outlier 倍数法、@usevolume 竞品广告 8 提示词、@caesarscales Zelva 32000 帧运镜配方 Article）+ GitHub 拉片工具 3 个（zhenbai123/GPT-code-video-skills 445★、riffkit/riffsheet 31★、brodyautomates/video-breakdown-machine 24★）；另刷新 11 个老条目 star（rea-video 15039→18832、OpenMotion 17874→19830、reanimate 2957→3846、lapian-notes 828→837、vibe-knowledge-video 227→264、ComfyUI-ReaVideoBreakdown 175→204、hook-lab 118→121、posts-design/mcp 85→89、zk-creative-process-skill 39→40、videomd 23→28、miko-video-ad-stack 23→24）；未收录 @Karloeb0 多平台 SOP（流水线类目，记信号）、@zhaozhaozhao914 八库清单（与库内及提示词优化库重复）；浏览器报告多处偏差已按 fxtwitter API 原文纠正（AI_DVD6 无 shots.json 说法、TraceJie 631 为剧本/张力/质量配比、LiEvancool 四步为量硬数/读坐标/分流模板/绕硬坑）
 - 2026-12-14 午档：新增 X 拉片干货 5 条（案例 70–74：@TWAISearch 1:1 复刻顺序写死 Article、@DemiInsight 广告六维拆解指令、@MannaAGI GPT-code-video-skills 反向拆片四条实操、@Adam38363368936 商业广告六要素公式复盘、@leaf_sanren 逐帧情绪追踪二创提示词结构经 @ChrisHKAI 引用补收）；未收录 @bkingfilm lapian-notes 推广帖（仓库已在拉片工具表、早档已刷新 star）；5 帖正文与时间戳均经 fxtwitter API 逐条直读核验，TWAISearch Article 全文已读，浏览器报告偏差已按原文纠正（MannaAGI 四条建议、Adam 四条提示词技巧浏览器漏带已补齐，ChrisHKAI 提示词实为 leaf_sanren 原帖内容、信息卡细节以原帖为准）
 - 2026-12-14 晚档：新增 X 拉片干货 5 条（案例 75–79：@EricBlock2100 像素 3D 科普 Skill 风格说明书+五段语法 Article、@mnscz133680 TikTok 全自动四暗坑+拆片探针、@EeAkkzdtv 53 帧逐帧拉片拆带货管线 Article、@sprocsw 拆片报告盲测+动感量化 Article、@leaf_sanren 原片加宠物照换主角）；未收录 @ASMD_BLSH/@EeAkkzdtv 两条 GPT-code-video-skills 转述与 @kkkm2238/@iskunzhenbai 两条 rea-video 转述（仓库与方法已在库内案例 28/62/72 与工具表）、@shenzhen226 HyperFrames 推广（已在流水线库）、@staley_leo 引用合集（@LiEvancool 已收案例 59）、@justamonolith 单条教训太薄记信号；5 帖正文与时间戳均经 fxtwitter API 逐条直读核验，三篇 Article 全文已读，浏览器报告偏差已按原文纠正（sprocsw 实为代码动画拆片盲测而非 14 镜头分镜、EeAkkzdtv 5 模块为风格/时长/基调/一致性锁定/三段分镜、leaf_sanren 为两张定妆照加原视频驱动而非逐镜提示词输出）
